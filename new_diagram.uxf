@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1.0">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>60</y>
+      <w>440</w>
+      <h>230</h>
+    </coordinates>
+    <panel_attributes>modelo::ContenidoAudiovisual
+--
+-titulo: String
+-genero: String
+-duracion: int
+--
++ContenidoAudiovisual(String titulo, String genero, int duracion): ctor
++getTitulo(): String
++setTitulo(String titulo): void
++getGenero(): String
++setGenero(String genero): void
++getDuracion(): int
++setDuracion(int duracion): void
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>450</x>
+      <y>80</y>
+      <w>370</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>modelo::Temporada
+--
+-serie: String
+-numero: int
+-episodios: int
+--
++Temporada(String serie, int numero, int episodios): ctor
++getSerie(): String
++getNumero(): int
++getEpisodios(): int
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>830</x>
+      <y>80</y>
+      <w>230</w>
+      <h>140</h>
+    </coordinates>
+    <panel_attributes>modelo::Actor
+--
+-nombre: String
+--
++Actor(String nombre): ctor
++getNombre(): String
++setNombre(String nombre): void
++getEdad(): Integer
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>320</y>
+      <w>290</w>
+      <h>140</h>
+    </coordinates>
+    <panel_attributes>modelo::Investigador
+--
+-nombre: String
+-edad: int
+--
++Investigador(String nombre, int edad): ctor
++getNombre(): String
++getEdad(): int
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>300</x>
+      <y>320</y>
+      <w>510</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>modelo::Documental
+--
+-investigador: String
+--
++Documental(String titulo, String genero, int duracion, String investigador): ctor
++getInvestigador(): String
++setInvestigador(String investigador): void
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>820</x>
+      <y>320</y>
+      <w>560</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>modelo::SerieTV
+--
+-temporadas: List&lt;Temporada&gt;
+--
++SerieTV(String titulo, String genero, int duracion, List&lt;Temporada&gt; temporadas): ctor
++getTemporadas(): List&lt;Temporada&gt;
++setTemporadas(List&lt;Temporada&gt; temporadas): void
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>470</y>
+      <w>360</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>modelo::Pelicula
+--
+--
++Pelicula(String titulo, String genero, int duracion): ctor
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

@@ -1,0 +1,74 @@
+Proyecto: Sistema de Contenidos Audiovisuales  
+Unidad 4 – Programación Limpia  
+Universidad Politécnica Salesiana
+
+Este proyecto implementa un sistema de gestión de contenidos audiovisuales aplicando:
+- Manejo de archivos (CSV/TXT)
+- Código limpio y refactorización
+- Principios SOLID
+- Patrón de diseño MVC
+- Pruebas unitarias con JUnit
+
+1. Objetivo del Proyecto
+Completar y mejorar el sistema de “Contenido Audiovisual” integrando películas, series, documentales, actores, temporadas e investigadores.  
+El propósito es crear un software mantenible, escalable y organizado, aplicando buenas prácticas de programación.
+
+2. Funcionalidades Principales
+- Registrar y cargar:
+  - Películas  
+  - Series de TV  
+  - Documentales  
+  - Actores  
+  - Temporadas  
+  - Investigadores  
+- Lectura de datos desde archivos CSV  
+- Guardado del estado del sistema en archivos  
+- Menú interactivo en consola  
+- Pruebas unitarias de las clases principales  
+
+3. Etapas Implementadas
+
+Etapa 1: Manejo de Archivos
+- Lectura de datos desde archivos CSV para inicializar objetos.
+- Escritura en archivo para guardar el estado de las listas.
+- Manejo adecuado de excepciones (`IOException`, `FileNotFoundException`).
+- Estructura separada para métodos de carga y guardado.
+
+Etapa 2: Refactorización y Código Limpio
+- Se renombraron métodos y clases con nombres claros.
+- Métodos largos se dividieron en funciones pequeñas.
+- Se eliminaron duplicados creando utilidades reutilizables.
+- Comentarios mejorados y solo donde es estrictamente necesario.
+
+Etapa 3: Principios SOLID
+- *SRP*: cada clase cumple un solo propósito.
+- *OCP*: nuevas clases pueden añadirse sin modificar las existentes.
+- *LSP*: Película, Serie y Documental sustituyen sin problemas a ContenidoAudiovisual.
+- *ISP*: interfaces separadas para lectura/escritura.
+- *DIP*: uso de interfaces en lugar de implementaciones directas.
+
+Etapa 4: Patrón MVC
+Modelo (Model)
+Contiene todas las clases de negocio:
+- ContenidoAudiovisual, Película, SerieTV, Documental  
+- Actor, Investigador  
+- Temporada  
+
+Vista (View) 
+Menú en consola que permite:
+- Listar contenidos  
+- Registrar nuevos datos  
+- Cargar/guardar archivos  
+
+Controlador (Controller) 
+Gestiona:
+- Operaciones entre Vista y Modelo  
+- Lógica del menú  
+- Procesamiento de datos  
+
+Etapa 5: Pruebas Unitarias (JUnit)
+- Pruebas para clases principales del modelo.  
+- Casos normales, excepciones y valores límite.  
+- Cobertura completa de las funciones más importantes.  
+
+Estructura del Proyecto.
